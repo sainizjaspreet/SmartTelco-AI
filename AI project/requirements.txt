@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+streamlit
+langgraph
+scikit-learn
+pytest
+httpx
+email-validator
+python-dotenv
+numpy
+joblib
+langchain-openai
+requests
